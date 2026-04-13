@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/6NA</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://images-ext-1.discordapp.net/external/du0EhOjLvYbspTE_kG6cu6ZABfCUU-8WTTVmObfwYPg/https/i.ibb.co/PGFXFBcp/ssstik-io-68-86-68-1775735188887.gif?width=411&height=293') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #919e1c;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #919e1c; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #919e1c; 
+            text-shadow: 0px 0px 8px #919e1c, 0px 0px 15px #919e1c, 0px 0px 25px #919e1c; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #ffffff; 
+            text-shadow: 0px 0px 8px #ffffff, 0px 0px 15px #ffffff, 0px 0px 25px #ffffff; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://images.alborsaanews.com/2014/11/1461329738_623728_638_195703_.jpg" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1472837378963017790/1493178198488256522/ssstik.io_68.86.68_1776071813553.mp4?ex=69de0610&is=69dcb490&hm=479bae342685917f8e644bef0bb7e100b069e922864da6bd501298f7edf0b9d6&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <div class="text">معلومات الخادم تحت ياخسته ههههه</div>
+    <div class="info" id="ip-info">
+        <strong>IP: <span id="ip"></span></strong><br>
+        <span><strong>City:</strong> <span id="city"></span></span><br>
+        <span><strong>Region:</strong> <span id="region"></span></span><br>
+        <span><strong>Country:</strong> <span id="country"></span></span><br>
+        <span><strong>Location:</strong> <span id="loc"></span></span><br>
+        <span><strong>Organization:</strong> <span id="org"></span></span><br>
+        <span><strong>Timezone:</strong> <span id="timezone"></span></span>
+    </div>
+    <div class="text">القضعاوي بغيابوووو ياغبي</div>
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
